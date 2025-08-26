@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--navbar-->
+    <nav class="navbar">
+        <h1 class="logo">FASHION</h1>
+        <ul class="nav-links">
+            <li class="active"><a href="#"></a>Home</li>
+            <li><a href="#"></a>About</li>
+            <li><a href="#"></a>Products</li>
+            <li><a href="#"></a>Collection</li>
+            <li class="ctn"><a href="#"></a>Contacts</li>
+        
+        </ul>
+        <img src="/images/menu-btn.png" alt="menu-btn" height="70px" width="50px">
+    </nav>
+    <header>
+        <div class="header-content">
+            <h2>Explore Your Fashion Style</h2>
+            <div class="line"></div>
+            <h1>A Wonderful Experience</h1>
+            <a href="#" class="ctn">Learn more</a>
+        
+        </div>
+    </header>
+
+    <!--About-->
+    <section class="about">
+        <div class="title">
+            <h1>About X Thrifts</h1>
+            <div class="line"></div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <img src="images/img1.jpg" alt="" height="300px" width="300px">
+                <h4>Our Specials</h4>
+                <p>This is one of our products that most customers love!</p>
+                <a href="#" class="ctn">Learn more</a>
+
+            </div>
+            <div class="col">
+                <img src="images/img2.jpg" alt="" height="300px" width="300px">
+                <h4>Elegant!</h4>
+                <p>Choose your outfit today and look extremely elegant while at it love!</p>
+                <a href="#" class="ctn">Learn more</a>
+                
+            </div>
+            <div class="col">
+                <img src="images/img3.jpg" alt="" height="300px" width="300px">
+                <h4>Mesmarizing!</h4>
+                <p>An outfit that will make all heads turn back. Choose it today!</p>
+                <a href="#" class="ctn">Learn more</a>
+                
+            </div>
+        </div>
+    </section>
+    <section class="products">
+       <div class="explore-products">
+        <h1>Explore our Products</h1>
+        <div class="line"></div>
+        <p>This a representation of what we offer. It will be good if you check them out to see if <br>they are of your preference. We have a variety and we hope you will love your experience here!</p>
+         <a href="#" class="ctn">Learn more</a>
+         </div>
+    </section>
+
+    <section class="Collection">
+        <div class="row">
+            <div class="line"></div>
+            <div class="col content-col">
+                <h1>UPCOMING COLLECTION</h1>
+                <P>These are a number of produts that are upcoming and I cannot wait for my baddies to try them. Reach out to us girlies!</P>
+                <a href="#" class="ctn">Learn more</a>
+
+            </div>
+            <div class="col image-col">
+                <div class="image-gallery">
+                    <img src="images/img4.jpg" alt="">
+                    <img src="images/imgA (1).jpg" alt="">
+                    <img src="images/imgB.jpg" alt="">
+                    <img src="images/imgC.jpg" alt="">
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section class="footer">
+        <p>00100 Langata, Nairobi Kenya | Phone:700-678-456 | Email:clareonyango@gmail.com</p>
+        <p>copyright © 2025 X Thrifts</p>
+    </section>
+    <script>
+        const menuBtn = document.querySelector('.menu-btn')
+        const navlinks = document.querySelector('.nav-links')
+
+        menuBtn.addEventListener('click',()=>{
+            navlinks.classList.toggle('mobile-menu')
+        })
+    </script>
+</body>
+</html>
